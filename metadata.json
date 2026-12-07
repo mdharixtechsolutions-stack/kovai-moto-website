@@ -1,0 +1,6 @@
+{
+  "name": "KBM | Premium Motorcycle Dealership",
+  "description": "Explore premium motorcycles from the world's leading brands at KBM. Authorized multi-brand dealership with genuine bikes, easy finance, and test rides.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
